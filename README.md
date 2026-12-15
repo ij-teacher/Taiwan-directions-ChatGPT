@@ -5,3 +5,7 @@
 每輪 22 題。從藍點看向橘點，先說「＿＿在＿＿的＿＿邊」，再選方向。初級練習四個方位，進階練習八個方位。
 
 下載 index.html 即可離線玩。線上版由 ij-teacher.github.io 的 Taiwan-directions-ChatGPT 資料夾發布，更新遊戲時請同步該資料夾。
+
+## [縣市拼圖](https://ij-teacher.github.io/Taiwan-directions-ChatGPT/#puzzle)
+
+把拼圖拖到對應的縣市或編號，也可以先點拼圖，再點地圖。按「提示」會標出目標。每拼對一塊，請跟同學說出畫面上的方位句。拼完 22 塊，再交換角色。
